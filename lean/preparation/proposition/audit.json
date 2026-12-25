@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first quotient at zero is one third and therefore fails this guard before primality.",
+      "clause": "integral",
+      "conclusion": "The divisor three condition excludes rounded noninteger quotients. The run count agrees with the assigned indexed entry.",
+      "definitions": "The divisor three condition excludes rounded noninteger quotients.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first quotient from four is seven, a prime, while the first quotient from zero is nonintegral.",
+      "clause": "prime",
+      "conclusion": "The successful step uses natural primality on the exact quotient. The run count agrees with the assigned indexed entry.",
+      "definitions": "The successful step uses natural primality on the exact quotient.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Only quotients along successful steps are interpreted as prime sequence terms.",
+      "clause": "iterate",
+      "conclusion": "The iterated function starts at the original nonnegative input and uses the polynomial quotient. The run count agrees with the assigned indexed entry.",
+      "definitions": "The iterated function starts at the original nonnegative input and uses the polynomial quotient.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At count zero this universal bound is empty and the first test must fail.",
+      "clause": "successes",
+      "conclusion": "Every step index strictly smaller than the returned count must be successful. The run count agrees with the assigned indexed entry.",
+      "definitions": "Every step index strictly smaller than the returned count must be successful.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The count four at input four is followed by the composite quotient 9790327.",
+      "clause": "stop",
+      "conclusion": "The failed step is tested at the returned count, after every successful quotient. The run count agrees with the assigned indexed entry.",
+      "definitions": "The failed step is tested at the returned count, after every successful quotient.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The recorded four at position four matches four primes and a subsequent composite.",
+      "clause": "row0",
+      "conclusion": "The first printed line occupies positions zero through thirty-four. The run count agrees with the assigned indexed entry.",
+      "definitions": "The first printed line occupies positions zero through thirty-four.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The three source rows continue without a duplicated boundary input.",
+      "clause": "row1",
+      "conclusion": "The second printed line continues consecutively at position thirty-five. The run count agrees with the assigned indexed entry.",
+      "definitions": "The second printed line continues consecutively at position thirty-five.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The output arity of the checked list agrees exactly with the printed prefix.",
+      "clause": "row2",
+      "conclusion": "The last printed line extends the finite list through position one hundred five. The run count agrees with the assigned indexed entry.",
+      "definitions": "The last printed line extends the finite list through position one hundred five.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exact list has 106 entries starting at zero and all are independently reproduced.",
+      "clause": "entries",
+      "conclusion": "Each bounded list index maps to the same natural input in the rule. The run count agrees with the assigned indexed entry.",
+      "definitions": "Each bounded list index maps to the same natural input in the rule.",
+      "dependencies": "The iteration and natural-primality definitions suffice for this clause without a global termination assumption.",
+      "hypotheses": "There is no assumption that the initial natural input itself is prime or positive.",
+      "nonvacuity": "The exact finite table has failed initial tests as well as successful iterations, all checked.",
+      "quantifiers": "The universal input ranges over each natural index of the finite printed list independently.",
+      "scope_and_credit": "This clause belongs to the original Karttunen prefix and uses the corrected zero-based indexing.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0251eda6657e84729fede7c7b659dbb92824e73a54f696e02e8eb99bdcc6f87c",
+  "repository": "lean4human/L4H-20261225-162503-D192-KarttunenPrimeRunTable",
+  "reviewer_operation": "site-review-NOd_kP2TqGj7aTyVYQvMt85hzobAbDTD_yzfHjF2eh4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The formal target keeps integral quotients and primality, the untested natural starting value, every claimed successful step and the first failure. Its final bound or quantifier is the one in the assigned source point. The exact replay verifies each assigned finite claim.",
+  "source_digest": "ea3de5741e9fd319cd80206867f5dd79dfc77b1f881c965d95c38ba621455731",
+  "target_id": "proposition"
+}
