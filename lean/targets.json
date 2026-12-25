@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-162503-D192-KarttunenPrimeRunTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "4c909560029b3cfca5a40ace487f72635dcde7ce0c6b645e92b06f1cf4876aec",
+      "source": {
+        "revision": "327187bc0f7a548e4e0fbb633c68b1a6b03b17f3",
+        "path": "README.md",
+        "sha256": "ea3de5741e9fd319cd80206867f5dd79dfc77b1f881c965d95c38ba621455731",
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "Antti Karttunen, OEIS A401383, revision twenty seven, lines two through five, complete initial data and rule. The offset is on line twenty.",
+        "prior_credit": "Antti Karttunen supplied the sequence and the table beginning at zero. Paolo Xausa contributed a separate implementation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a nonnegative integer $n$, start with $x_0=n$. At each step compute\n$$x_{j+1}=\\frac{x_j^2+x_j+1}{3}.$$\nStop at the first result that is not an integer prime, including any nonintegral result. The starting value is never tested. Write $a(n)=k$ if $x_1,\\ldots,x_k$ are prime and $x_{k+1}$ fails the test.\n\nThe values for $0\\le n\\le105$ are as follows.\n\n$(a(0),\\ldots,a(9))=(0,0,0,0,4,0,0,3,0,0)$  \n$(a(10),\\ldots,a(19))=(1,0,0,1,0,0,0,0,0,2)$  \n$(a(20),\\ldots,a(29))=(0,0,0,0,0,0,0,0,3,0)$  \n$(a(30),\\ldots,a(39))=(0,1,0,0,1,0,0,0,0,0)$  \n$(a(40),\\ldots,a(49))=(1,0,0,1,0,0,0,0,0,0)$  \n$(a(50),\\ldots,a(59))=(0,0,1,0,0,0,0,0,0,0)$  \n$(a(60),\\ldots,a(69))=(0,0,0,0,0,0,0,0,0,0)$  \n$(a(70),\\ldots,a(79))=(2,0,0,1,0,0,1,0,0,0)$  \n$(a(80),\\ldots,a(89))=(0,0,1,0,0,2,0,0,0,0)$  \n$(a(90),\\ldots,a(99))=(0,1,0,0,0,0,0,3,0,0)$  \n$(a(100),\\ldots,a(105))=(0,0,0,1,0,0)$",
+          "title": "Initial prime run lengths for a quadratic iteration",
+          "value": "The full prefix distinguishes a failed first step from one or more successful steps and checks the indexing at zero."
+        },
+        "zh": {
+          "statement": "从非负整数 $x_0=n$ 出发，每步计算\n$$x_{j+1}=\\frac{x_j^2+x_j+1}{3}.$$\n遇到第一个不是素数的结果就停止，非整数也会使迭代停止。不检查起点本身。若 $x_1,\\ldots,x_k$ 都是素数，而 $x_{k+1}$ 未通过检验，记 $a(n)=k$。\n\n当 $0\\le n\\le105$ 时，各项依次如下。\n\n$(a(0),\\ldots,a(9))=(0,0,0,0,4,0,0,3,0,0)$  \n$(a(10),\\ldots,a(19))=(1,0,0,1,0,0,0,0,0,2)$  \n$(a(20),\\ldots,a(29))=(0,0,0,0,0,0,0,0,3,0)$  \n$(a(30),\\ldots,a(39))=(0,1,0,0,1,0,0,0,0,0)$  \n$(a(40),\\ldots,a(49))=(1,0,0,1,0,0,0,0,0,0)$  \n$(a(50),\\ldots,a(59))=(0,0,1,0,0,0,0,0,0,0)$  \n$(a(60),\\ldots,a(69))=(0,0,0,0,0,0,0,0,0,0)$  \n$(a(70),\\ldots,a(79))=(2,0,0,1,0,0,1,0,0,0)$  \n$(a(80),\\ldots,a(89))=(0,0,1,0,0,2,0,0,0,0)$  \n$(a(90),\\ldots,a(99))=(0,1,0,0,0,0,0,3,0,0)$  \n$(a(100),\\ldots,a(105))=(0,0,0,1,0,0)$",
+          "title": "二次迭代中连续素数值的初始计数",
+          "value": "完整初值表区分首步失败和连续多次成功，也检验从零开始的下标。"
+        }
+      }
+    }
+  }
 }
