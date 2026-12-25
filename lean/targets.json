@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "4c909560029b3cfca5a40ace487f72635dcde7ce0c6b645e92b06f1cf4876aec",
-      "source": {
-        "revision": "327187bc0f7a548e4e0fbb633c68b1a6b03b17f3",
-        "path": "README.md",
-        "sha256": "ea3de5741e9fd319cd80206867f5dd79dfc77b1f881c965d95c38ba621455731",
-        "authors": [
-          "Antti Karttunen"
-        ],
-        "locator": "Antti Karttunen, OEIS A401383, revision twenty seven, lines two through five, complete initial data and rule. The offset is on line twenty.",
-        "prior_credit": "Antti Karttunen supplied the sequence and the table beginning at zero. Paolo Xausa contributed a separate implementation."
-      },
       "reading": {
         "en": {
           "statement": "For a nonnegative integer $n$, start with $x_0=n$. At each step compute\n$$x_{j+1}=\\frac{x_j^2+x_j+1}{3}.$$\nStop at the first result that is not an integer prime, including any nonintegral result. The starting value is never tested. Write $a(n)=k$ if $x_1,\\ldots,x_k$ are prime and $x_{k+1}$ fails the test.\n\nThe values for $0\\le n\\le105$ are as follows.\n\n$(a(0),\\ldots,a(9))=(0,0,0,0,4,0,0,3,0,0)$  \n$(a(10),\\ldots,a(19))=(1,0,0,1,0,0,0,0,0,2)$  \n$(a(20),\\ldots,a(29))=(0,0,0,0,0,0,0,0,3,0)$  \n$(a(30),\\ldots,a(39))=(0,1,0,0,1,0,0,0,0,0)$  \n$(a(40),\\ldots,a(49))=(1,0,0,1,0,0,0,0,0,0)$  \n$(a(50),\\ldots,a(59))=(0,0,1,0,0,0,0,0,0,0)$  \n$(a(60),\\ldots,a(69))=(0,0,0,0,0,0,0,0,0,0)$  \n$(a(70),\\ldots,a(79))=(2,0,0,1,0,0,1,0,0,0)$  \n$(a(80),\\ldots,a(89))=(0,0,1,0,0,2,0,0,0,0)$  \n$(a(90),\\ldots,a(99))=(0,1,0,0,0,0,0,3,0,0)$  \n$(a(100),\\ldots,a(105))=(0,0,0,1,0,0)$",
@@ -35,7 +23,43 @@
           "title": "二次迭代中连续素数值的初始计数",
           "value": "完整初值表区分首步失败和连续多次成功，也检验从零开始的下标。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero successful steps means the very first test fails. The seed is never tested. An infinite orbit without failure has no finite length.",
+        "correspondence": {
+          "conclusion": "The full list has the given length and gives the exact stopping counts.",
+          "correspondence": "The divisibility test rules out every nonintegral quotient. Integer division therefore agrees with exact division on each successful step. The earlier tests cover all indices strictly below the count. Failure at that count tests the next output. No term after failure is used.",
+          "definitions": "Nonnegative integer seeds and counts. A successful step produces an integer prime.",
+          "hypotheses": "All indices in the list starting at zero.",
+          "reviewer": "site-review-NOd_kP2TqGj7aTyVYQvMt85hzobAbDTD_yzfHjF2eh4",
+          "scope": "Zero successful steps means the very first test fails. The seed is never tested. An infinite orbit without failure has no finite length.",
+          "source_statement": "For a nonnegative integer $n$, start with $x_0=n$. At each step compute\n$$x_{j+1}=\\frac{x_j^2+x_j+1}{3}.$$\nStop at the first result that is not an integer prime, including any nonintegral result. The starting value is never tested. Write $a(n)=k$ if $x_1,\\ldots,x_k$ are prime and $x_{k+1}$ fails the test.\n\nThe values for $0\\le n\\le105$ are as follows.\n\n$(a(0),\\ldots,a(9))=(0,0,0,0,4,0,0,3,0,0)$  \n$(a(10),\\ldots,a(19))=(1,0,0,1,0,0,0,0,0,2)$  \n$(a(20),\\ldots,a(29))=(0,0,0,0,0,0,0,0,3,0)$  \n$(a(30),\\ldots,a(39))=(0,1,0,0,1,0,0,0,0,0)$  \n$(a(40),\\ldots,a(49))=(1,0,0,1,0,0,0,0,0,0)$  \n$(a(50),\\ldots,a(59))=(0,0,1,0,0,0,0,0,0,0)$  \n$(a(60),\\ldots,a(69))=(0,0,0,0,0,0,0,0,0,0)$  \n$(a(70),\\ldots,a(79))=(2,0,0,1,0,0,1,0,0,0)$  \n$(a(80),\\ldots,a(89))=(0,0,1,0,0,2,0,0,0,0)$  \n$(a(90),\\ldots,a(99))=(0,1,0,0,0,0,0,3,0,0)$  \n$(a(100),\\ldots,a(105))=(0,0,0,1,0,0)$"
+        },
+        "dependencies": "Natural numbers, division and divisibility, primality, function iteration, finite indices and lists.",
+        "domains": "Nonnegative integer seeds and counts. A successful step produces an integer prime.",
+        "evidence": {
+          "audit_sha256": "a4d5f24516ab925ba24e73dd261867984872c2a18a92b6037adf177ac903633d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0251eda6657e84729fede7c7b659dbb92824e73a54f696e02e8eb99bdcc6f87c"
+        },
+        "nonvacuity": "Zero stops immediately and four has four successful steps.",
+        "preparer": "site-publication-327187bc0f7a548e4e0fbb633c68b1a6b03b17f3",
+        "reviewer": "site-review-NOd_kP2TqGj7aTyVYQvMt85hzobAbDTD_yzfHjF2eh4",
+        "source_sha256": "ea3de5741e9fd319cd80206867f5dd79dfc77b1f881c965d95c38ba621455731",
+        "target_digest": "4c909560029b3cfca5a40ace487f72635dcde7ce0c6b645e92b06f1cf4876aec"
+      },
+      "source": {
+        "authors": [
+          "Antti Karttunen"
+        ],
+        "locator": "Antti Karttunen, OEIS A401383, revision twenty seven, lines two through five, complete initial data and rule. The offset is on line twenty.",
+        "path": "README.md",
+        "prior_credit": "Antti Karttunen supplied the sequence and the table beginning at zero. Paolo Xausa contributed a separate implementation.",
+        "revision": "327187bc0f7a548e4e0fbb633c68b1a6b03b17f3",
+        "sha256": "ea3de5741e9fd319cd80206867f5dd79dfc77b1f881c965d95c38ba621455731"
+      },
+      "state": "ready",
+      "target_digest": "4c909560029b3cfca5a40ace487f72635dcde7ce0c6b645e92b06f1cf4876aec"
     }
   }
 }
